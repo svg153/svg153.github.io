@@ -34,5 +34,41 @@
   "governance": {
     "scope": "Current profile and future-facing biographies only; do not rewrite historical talks, event submissions, or past role descriptions.",
     "sync_status": "Source proposed; downstream sites and private CV files require explicit synchronization. No automatic deployment is configured."
-  }
+  },
+  "selected_2026": [
+    {
+      "name": "AcademyVerso 2026",
+      "date": "2026-11-26",
+      "role": "Session demo co-presenter",
+      "collaborators": [
+        "David Oliva"
+      ],
+      "url": "https://github.com/davidop/academyverso-2026",
+      "demo_url": "https://davidop.github.io/academyverso-2026/presentation-demo/"
+    },
+    {
+      "name": "NetCoreConf Madrid 2026",
+      "date": "2026",
+      "role": "AI SDLC talk materials",
+      "url": "https://github.com/netcoreconf-governance/netcoreconf-madrid-2026-ai-sdlc"
+    },
+    {
+      "name": "Dev Days Students Madrid",
+      "date": "2026",
+      "role": "Community event",
+      "url": "https://luma.com/e7xm7045"
+    },
+    {
+      "name": "Projections PR artifact feedback",
+      "date": "2026-12-12",
+      "role": "Contributor feedback",
+      "url": "https://github.com/githubnext/projections/issues/876#issuecomment-7655507823"
+    },
+    {
+      "name": "Projections artifact compatibility feedback",
+      "date": "2026-12-16",
+      "role": "Contributor feedback",
+      "url": "https://github.com/githubnext/projections/issues/1181#issuecomment-7754871788"
+    }
+  ]
 }
