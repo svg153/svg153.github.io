@@ -1,7 +1,6 @@
 # svg153.github.io
 
-Personal website of [Sergio Valverde](https://svg153.github.io), focused on
-Platform Engineering, DevOps, GitHub, automation and technology communities.
+Personal website of [Sergio Valverde](https://svg153.github.io), Platform Engineer and GitHub Star. It covers developer experience, automation, software delivery and community work.
 
 The site is a dependency-free static website made with HTML, CSS and local
 assets. It contains a short profile, technical interests, links to the blog,
@@ -37,6 +36,11 @@ manually from the Actions tab.
 The repository must use **GitHub Actions** as the Pages build and deployment
 source in the repository's Pages settings. The workflow only publishes the
 contents of this repository; it does not build or copy another project.
+
+## Professional profile data
+
+[`profile.json`](profile.json) is a public-only profile and portfolio export.
+It contains no employer or internal title. The other sites do not consume it automatically yet.
 
 ## Repository structure
 
