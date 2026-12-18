@@ -1,8 +1,6 @@
 # svg153.github.io
 
-Personal website of [Sergio Valverde](https://svg153.github.io), focused on developer platforms, GitHub, DevEx, AI-assisted software delivery
-and technology communities. Current professional positioning:
-**Developer Platforms & AI SDLC Architect @ Accenture**.
+Personal website of [Sergio Valverde](https://svg153.github.io), Platform Engineer and GitHub Star. It covers developer experience, automation, software delivery and community work.
 
 The site is a dependency-free static website made with HTML, CSS and local
 assets. It contains a short profile, technical interests, links to the blog,
@@ -41,10 +39,8 @@ contents of this repository; it does not build or copy another project.
 
 ## Professional profile data
 
-Public current-state professional fields are proposed in [`profile.json`](profile.json).
-The integration plan and historical-content guardrails are documented in
-[`docs/profile-synchronization.md`](docs/profile-synchronization.md). The other
-sites are **not yet synchronized automatically**.
+[`profile.json`](profile.json) is a public-only profile and portfolio export.
+It contains no employer or internal title. The other sites do not consume it automatically yet.
 
 ## Repository structure
 
